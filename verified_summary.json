@@ -1,0 +1,254 @@
+{
+  "records_raw_including_duplicates": 6005,
+  "records_clean": 6000,
+  "duplicate_rows_removed": 5,
+  "cancelled": 127,
+  "diverted": 32,
+  "operated": 5841,
+  "carrier_performance": [
+    {
+      "carrier_code": "EF",
+      "carrier_name": "EagleFly",
+      "scheduled": 987,
+      "cancelled": 28,
+      "diverted": 11,
+      "operated": 948,
+      "on_time": 460,
+      "on_time_pct": 48.52,
+      "avg_arrival_delay_min": 16.88
+    },
+    {
+      "carrier_code": "AX",
+      "carrier_name": "AeroX",
+      "scheduled": 1052,
+      "cancelled": 12,
+      "diverted": 7,
+      "operated": 1033,
+      "on_time": 469,
+      "on_time_pct": 45.4,
+      "avg_arrival_delay_min": 18.86
+    },
+    {
+      "carrier_code": "DV",
+      "carrier_name": "DeltaVista",
+      "scheduled": 1001,
+      "cancelled": 22,
+      "diverted": 4,
+      "operated": 975,
+      "on_time": 390,
+      "on_time_pct": 40.0,
+      "avg_arrival_delay_min": 21.51
+    },
+    {
+      "carrier_code": "BL",
+      "carrier_name": "BlueLine Air",
+      "scheduled": 1039,
+      "cancelled": 22,
+      "diverted": 4,
+      "operated": 1013,
+      "on_time": 361,
+      "on_time_pct": 35.64,
+      "avg_arrival_delay_min": 24.86
+    },
+    {
+      "carrier_code": "GT",
+      "carrier_name": "GlobeTransit",
+      "scheduled": 961,
+      "cancelled": 24,
+      "diverted": 1,
+      "operated": 936,
+      "on_time": 274,
+      "on_time_pct": 29.27,
+      "avg_arrival_delay_min": 27.6
+    },
+    {
+      "carrier_code": "CR",
+      "carrier_name": "Crown Regional",
+      "scheduled": 960,
+      "cancelled": 19,
+      "diverted": 5,
+      "operated": 936,
+      "on_time": 267,
+      "on_time_pct": 28.53,
+      "avg_arrival_delay_min": 29.84
+    }
+  ],
+  "top_routes_by_late_rate_min_12_flights": [
+    {
+      "route": "LAX-ATL",
+      "scheduled": 41,
+      "operated": 41,
+      "late": 32,
+      "late_pct": 78.05,
+      "cancelled": 0,
+      "avg_delay": 30.12
+    },
+    {
+      "route": "SEA-ATL",
+      "scheduled": 58,
+      "operated": 57,
+      "late": 44,
+      "late_pct": 77.19,
+      "cancelled": 1,
+      "avg_delay": 29.04
+    },
+    {
+      "route": "SFO-ATL",
+      "scheduled": 43,
+      "operated": 43,
+      "late": 33,
+      "late_pct": 76.74,
+      "cancelled": 0,
+      "avg_delay": 33.74
+    },
+    {
+      "route": "ATL-LAX",
+      "scheduled": 44,
+      "operated": 43,
+      "late": 33,
+      "late_pct": 76.74,
+      "cancelled": 1,
+      "avg_delay": 30.23
+    },
+    {
+      "route": "SEA-JFK",
+      "scheduled": 47,
+      "operated": 47,
+      "late": 36,
+      "late_pct": 76.6,
+      "cancelled": 0,
+      "avg_delay": 31.55
+    },
+    {
+      "route": "SFO-MIA",
+      "scheduled": 39,
+      "operated": 38,
+      "late": 29,
+      "late_pct": 76.32,
+      "cancelled": 1,
+      "avg_delay": 33.34
+    },
+    {
+      "route": "ORD-JFK",
+      "scheduled": 43,
+      "operated": 42,
+      "late": 32,
+      "late_pct": 76.19,
+      "cancelled": 1,
+      "avg_delay": 33.79
+    },
+    {
+      "route": "ATL-DEN",
+      "scheduled": 48,
+      "operated": 48,
+      "late": 36,
+      "late_pct": 75.0,
+      "cancelled": 0,
+      "avg_delay": 30.81
+    },
+    {
+      "route": "JFK-DFW",
+      "scheduled": 55,
+      "operated": 55,
+      "late": 41,
+      "late_pct": 74.55,
+      "cancelled": 0,
+      "avg_delay": 25.75
+    },
+    {
+      "route": "BOS-ATL",
+      "scheduled": 43,
+      "operated": 43,
+      "late": 32,
+      "late_pct": 74.42,
+      "cancelled": 0,
+      "avg_delay": 28.51
+    }
+  ],
+  "monthly_late_rate": [
+    {
+      "month": 1,
+      "scheduled": 513,
+      "operated": 495,
+      "late": 329,
+      "late_pct": 66.46
+    },
+    {
+      "month": 2,
+      "scheduled": 480,
+      "operated": 469,
+      "late": 309,
+      "late_pct": 65.88
+    },
+    {
+      "month": 3,
+      "scheduled": 489,
+      "operated": 480,
+      "late": 276,
+      "late_pct": 57.5
+    },
+    {
+      "month": 4,
+      "scheduled": 447,
+      "operated": 434,
+      "late": 263,
+      "late_pct": 60.6
+    },
+    {
+      "month": 5,
+      "scheduled": 529,
+      "operated": 513,
+      "late": 300,
+      "late_pct": 58.48
+    },
+    {
+      "month": 6,
+      "scheduled": 518,
+      "operated": 507,
+      "late": 295,
+      "late_pct": 58.19
+    },
+    {
+      "month": 7,
+      "scheduled": 485,
+      "operated": 473,
+      "late": 314,
+      "late_pct": 66.38
+    },
+    {
+      "month": 8,
+      "scheduled": 534,
+      "operated": 511,
+      "late": 345,
+      "late_pct": 67.51
+    },
+    {
+      "month": 9,
+      "scheduled": 489,
+      "operated": 474,
+      "late": 267,
+      "late_pct": 56.33
+    },
+    {
+      "month": 10,
+      "scheduled": 524,
+      "operated": 517,
+      "late": 303,
+      "late_pct": 58.61
+    },
+    {
+      "month": 11,
+      "scheduled": 485,
+      "operated": 472,
+      "late": 282,
+      "late_pct": 59.75
+    },
+    {
+      "month": 12,
+      "scheduled": 507,
+      "operated": 496,
+      "late": 337,
+      "late_pct": 67.94
+    }
+  ]
+}
